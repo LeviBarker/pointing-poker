@@ -31,14 +31,14 @@
 
         <div style="position: fixed; bottom: 8px; right: 16px; transition-duration: 800ms; min-width: 156px">
           <span [style.opacity]="agreement > 98 && room.show_cards ? 1 : 0"
-            style="transition-duration: 600ms; position: absolute; top: 0; left: -100%; background-color: white; color: #222; font-family: Monospace, sans-serif; padding: 2px 6px; border-radius: 4px;">It's
+            style="transition-duration: 600ms; position: absolute; top: 0; left: -100%; background-color: white; color: #222; border: 1px solid rgba(0, 0, 0, 0.12); font-family: Monospace, sans-serif; padding: 2px 6px; border-radius: 4px;">It's
             {{ PokemonMap[room.easterEggId] }}!
           </span>
           <!--      <div style="position: absolute; bottom: 2px; width: 100%; display: flex; justify-content: center; align-items: flex-end;">-->
           <!--        <img style="opacity: 0" width="24px" [ngClass]="{'bounce': agreement > 98 && room.show_cards}" [style.opacity]="agreement > 98 && room.show_cards ? 1 : 0" src="assets/pokeball.png" />-->
           <!--      </div>-->
           <img style="max-width: 128px; opacity: 1; transition-duration: 600ms; transform-origin: bottom center;"
-            [style.filter]="agreement > 98 && room.show_cards ? '' : 'brightness(0) invert(1)'"
+            [style.filter]="agreement > 98 && room.show_cards ? '' : 'brightness(0)'"
             [src]="'https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/' + room.easterEggId + '.png'" />
           <div [style.opacity]="agreement > 98 && room.show_cards ? 0 : 1"
             style="position: absolute; width: 100%; display: flex; justify-content: center; bottom: 0">
@@ -122,7 +122,7 @@
             </mat-menu>
             <mat-form-field *ngIf="user.id === currentUser.uid; else userText" color="accent" appearance="outline"
               class="example-full-width custom-field">
-              <mat-label>Name <span *ngIf="!user.locked && user.id == room.owner_uid" style="color: #69f0ae;">(Room
+              <mat-label>Name <span *ngIf="!user.locked && user.id == room.owner_uid" style="color: #2e7d32;">(Room
                   Owner)</span></mat-label>
               <input matInput style="height: 24px;" [readonly]="currentUser.uid !== user.id" [(ngModel)]="username"
                 (keydown.enter)="updateUser(user)" (blur)="updateUser(user)">
@@ -134,9 +134,9 @@
                 style="margin-right: 8px; margin-left: 8px; margin-top: 0; text-overflow: ellipsis;
     white-space: nowrap; max-width: 232px; overflow: hidden; display: flex; flex-direction: column; align-items: flex-start;">
                 <span>{{ user.name }}</span>
-                <span *ngIf="!user.locked && user.id == room.owner_uid" style="color: #69f0ae; font-size: 10px;">Room
+                <span *ngIf="!user.locked && user.id == room.owner_uid" style="color: #2e7d32; font-size: 10px;">Room
                   Owner</span>
-                <span *ngIf="user.role" style="color: #69f0ae; font-size: 10px;">{{user.role}}</span>
+                <span *ngIf="user.role" style="color: #2e7d32; font-size: 10px;">{{user.role}}</span>
               </span>
             </ng-template>
 

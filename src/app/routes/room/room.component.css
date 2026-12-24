@@ -23,11 +23,11 @@
 .user-container {
   padding: 0 8px;
   border-radius: 12px;
-  background: rgba(33,33,33,.25);
+  background: rgba(0, 0, 0, 0.04);
 }
 
 .current-user-container {
-  background: rgba(105, 240, 174, 0.09);
+  background: rgba(46, 125, 50, 0.08);
 }
 
 .user-container > * {
@@ -35,7 +35,7 @@
 }
 
 .current-user {
-  border: 1px solid #69f0ae;
+  border: 1px solid #2e7d32;
 }
 
 .other-user {
