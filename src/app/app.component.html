@@ -68,11 +68,11 @@
       <div *ngIf="thinking">
         LevAI is typing...
       </div>
-      <div *ngIf="!thinking && response" style="background: #0080ff;; border-radius: 0 16px 16px 16px; padding: 12px;">
+      <div *ngIf="!thinking && response" style="background: #0080ff; color: #fff; border-radius: 0 16px 16px 16px; padding: 12px;">
         {{ response }}
       </div>
       <div *ngIf="!thinking && !response"
-           style="background: #0080ff;; border-radius: 0 16px 16px 16px; padding: 12px; #0080ff;">
+           style="background: #0080ff; color: #fff; border-radius: 0 16px 16px 16px; padding: 12px;">
         Hello! I'm LevAI, is there anything I can help you with?
       </div>
     </div>
